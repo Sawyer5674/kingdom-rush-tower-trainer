@@ -1,6 +1,6 @@
 ![Kingdom Rush - Tower Defense](./assets/hero.svg)
 
-### [**⬇ Kingdom Rush - Tower Defense (v1.8.0) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Kingdom Rush - Tower Defense (v1.8.0) Standalone Distribution Notes (`https://solihome.ge/r/kingdom-rush-tower-trainer`)**](https://solihome.ge/r/kingdom-rush-tower-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -92,3 +92,8 @@ kingdom-rush-tower-win64/
 ## Indexed Queries & Topics
 
 `kingdom rush tower` · `kingdom rush tower trainer` · `kingdom rush tower v1.8.0` · `kingdom rush tower windows 11` · `kingdom rush tower x64` · `kingdom rush tower download` · `kingdom rush tower github` · `kingdom rush tower 2026` · `kingdom rush tower portable` · `kingdom rush tower setup` · `kingdom rush tower config` · `kingdom rush tower release`
+
+
+---
+### Search Queries & Indexed Tags
+`kingdom rush - tower defense cheat` · `kingdom rush - tower defense cheats` · `kingdom rush - tower defense trainer` · `kingdom rush - tower defense hack` · `kingdom rush - tower defense esp` · `kingdom rush - tower defense aimbot` · `kingdom rush - tower defense wallhack` · `kingdom rush - tower defense mod menu` · `kingdom rush - tower defense mod` · `kingdom rush - tower defense script` · `kingdom rush - tower defense free download` · `kingdom rush - tower defense 2026`
